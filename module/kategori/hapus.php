@@ -1,0 +1,1 @@
+<?php Crud::hapus("kategori");
